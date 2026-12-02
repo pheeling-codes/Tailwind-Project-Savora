@@ -1,11 +1,6 @@
 # Tailwind-Project-Savora
 
-# Tailwind-Project-Edubridge
-
-
-# TAILWIND CSS — FULL WEBSITE CLASSWORK
-
-## General Instructions for All Five Projects
+## General Instructions for the project
 
 You are required to build a complete, professional-looking website using **HTML5 and Tailwind CSS v4**.
 
